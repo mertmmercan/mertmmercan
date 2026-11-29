@@ -1,50 +1,59 @@
-<h1 align="center">Mert Mercan</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=190&section=header&text=Mert%20Mercan&fontColor=e6edf3&fontSize=52&fontAlignY=38&desc=Software%20%26%20AI%20Developer&descAlignY=60&descSize=18" width="100%" alt="Mert Mercan">
 
 <p align="center">
-  <b>Software &amp; AI Developer · RAG, LLM applications &amp; multi-agent systems</b><br>
-  İstanbul, Türkiye
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=%24+building+RAG+pipelines+that+cite+their+sources;%24+orchestrating+multi-agent+systems;%24+running+local+LLMs+%E2%80%94+your+data+stays+yours;%24+shipping+AI+people+can+trust" alt="Typing SVG">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/location-İstanbul,_TR-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff&labelColor=161b22" alt="İstanbul">
+  <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-0d1117?style=for-the-badge&logo=githubactions&logoColor=58a6ff&labelColor=161b22" alt="GGSOFT">
 </p>
 
-I build LLM-powered products that people can actually trust: retrieval pipelines that cite their sources, agents with guardrails and a human in the loop, and local-first tools that keep private data on the user's own machine.
+---
 
-- 🔎 **RAG:** hybrid retrieval (vector + BM25), reranking, grounded answers with citations
-- 🤖 **Agents:** multi-agent orchestration, structured outputs, guardrails, approval flows
-- 🔒 **Local-first AI:** running open models with Ollama / vLLM so data never leaves the device
-- 🇹🇷 Turkish (native) · 🇬🇧 English
+### `~/about-me`
 
-## Featured projects
+```python
+class MertMercan:
+    role      = "Software & AI Developer"
+    company   = "GGSOFT · Paperwork"
+    location  = "İstanbul, Türkiye"
+    languages = ["Türkçe", "English"]
+
+    focus = {
+        "rag":         "hybrid retrieval, reranking, grounded answers with citations",
+        "agents":      "multi-agent orchestration, guardrails, human-in-the-loop",
+        "local_first": "open models via Ollama / vLLM — data never leaves the device",
+    }
+
+    def motto(self) -> str:
+        return "Ship AI people can trust."
+```
+
+### `~/featured-projects`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [MailRag](https://github.com/mertmmercan/MailRag)
-A fully **offline email assistant**. Sync your mailbox over IMAP (or import `.mbox`), organise it with Outlook-style folders and move/copy rules, then ask questions in plain language and get answers with clickable sources.
+#### 📬 [MailRag](https://github.com/mertmmercan/MailRag)
+A fully **offline email assistant**. Sync over IMAP (or import `.mbox`), organise with Outlook-style folders and move/copy rules, then ask questions in plain language and get answers with clickable sources.
 
-Hybrid search (SQLite FTS5 + `bge-m3` embeddings, RRF fusion) · local LLM via Ollama · no cloud, no API costs.
-
-`Python` `FastAPI` `SQLite` `Ollama` `RAG`
+```diff
++ hybrid search: SQLite FTS5 + bge-m3 embeddings (RRF)
++ local LLM via Ollama — no cloud, no API costs
+```
 
 </td>
 <td width="50%" valign="top">
 
-### [Yazılım Ofisi](https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi)
-An **AI software team in a 3D office** that runs on your computer. A general-manager agent plans the work and hands it to software, test and security departments; every plan, fix and GitHub release waits for **your approval**.
+#### 🏢 [Yazılım Ofisi](https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi)
+An **AI software team in a 3D office** on your own machine. A general-manager agent plans the work for software, test and security departments; every plan, fix and release waits for **your approval**.
 
-Multi-agent orchestration · team-lead meetings · built-in secret scanning before publishing.
-
-`JavaScript` `Node.js` `Multi-agent` `Claude`
+```diff
++ multi-agent orchestration & team-lead meetings
++ secret scanning before every GitHub release
+```
 
 </td>
 </tr>
@@ -54,31 +63,68 @@ Multi-agent orchestration · team-lead meetings · built-in secret scanning befo
 </tr>
 </table>
 
-## Production work
+### `~/production-work`
 
 <sub>Private codebases built for clients and employers.</sub>
 
-- **Multi-agent decisioning platform for e-commerce:** autonomous agents for customer-behaviour analysis (RFM segmentation, LTV, churn, bundling, win-back). Every decision is checked by guardrails and an arbiter before it is written to a single decision log.
-- **Multi-agent content pipeline:** ingestion → drafting → fact-checking & compliance → editing → SEO, orchestrated end to end.
-- **Multi-user local RAG service:** parallel ingestion and querying, embedding retrieval with CrossEncoder reranking, answers grounded in database records.
-- **Intelligent document processing:** schema-driven (Pydantic) extraction from heterogeneous documents with generative models, able to run offline.
-- **Email intelligence:** tasks and assignments extracted from email with generative AI and NER, delivered as structured JSON.
-- **AI-assisted OKR & performance platform:** REST API with a local-or-hosted LLM module for performance prediction, risk analysis and KPI suggestions.
+```yaml
+- name: Multi-agent decisioning platform (e-commerce)
+  what: autonomous agents for RFM segmentation, LTV, churn, bundling & win-back
+  how:  every decision passes guardrails + an arbiter before the decision log
 
-## Tech stack
+- name: Multi-agent content pipeline
+  what: ingestion → drafting → fact-check & compliance → editing → SEO
 
-| | |
-|:--|:--|
-| **Languages** | Python · TypeScript / JavaScript · Go · SQL |
-| **LLMs & agents** | OpenAI & Claude APIs · Claude Agent SDK · MCP · LangChain · tool calling · structured outputs · guardrails · human-in-the-loop |
-| **RAG & NLP** | embeddings · vector search · BM25 / hybrid retrieval · CrossEncoder reranking · NER · Hugging Face · sentence-transformers · Ollama · vLLM |
-| **Backend & data** | FastAPI · Ray · Temporal.io · PostgreSQL · MSSQL · SQLite · Prisma · event-driven architecture |
-| **Frontend & desktop** | React · Next.js · Electron |
-| **DevOps** | Docker · GitHub Actions · Linux |
+- name: Multi-user local RAG service
+  what: parallel ingestion & querying, CrossEncoder reranking, DB-grounded answers
 
-## Experience
+- name: Intelligent document processing
+  what: schema-driven (Pydantic) extraction from heterogeneous documents, offline-capable
 
-- **GGSOFT** · Software & AI Developer, *Paperwork*
+- name: Email intelligence
+  what: tasks & assignments extracted from email with generative AI + NER → JSON
+
+- name: AI-assisted OKR & performance platform
+  what: REST API with local-or-hosted LLM for prediction, risk analysis & KPI suggestions
+```
+
+### `~/tech-stack`
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go">
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude">
+  <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=1C9C8C" alt="LangChain">
+  <img src="https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/vLLM-0d1117?style=for-the-badge&logo=lightning&logoColor=58a6ff" alt="vLLM">
+  <img src="https://img.shields.io/badge/MCP-0d1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Ray-0d1117?style=for-the-badge&logo=ray&logoColor=028CF0" alt="Ray">
+  <img src="https://img.shields.io/badge/Temporal-0d1117?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal">
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=4FA6DA" alt="SQLite">
+  <img src="https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Electron-0d1117?style=for-the-badge&logo=electron&logoColor=47848F" alt="Electron">
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
+</p>
 
 ---
 
@@ -94,3 +140,5 @@ Merhaba, ben Mert. Yapay zekâ destekli yazılımlar geliştiriyorum: kaynak gö
 Şu an **GGSOFT**'ta *Paperwork* üzerinde Yazılım ve Yapay Zekâ Geliştiricisi olarak çalışıyorum.
 
 </details>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=110&section=footer" width="100%" alt="">
