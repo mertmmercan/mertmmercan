@@ -1,12 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=190&section=header&text=Mert%20Mercan&fontColor=e6edf3&fontSize=52&fontAlignY=38&desc=Software%20%26%20AI%20Developer&descAlignY=60&descSize=18" width="100%" alt="Mert Mercan">
+<img src="assets/header.svg" width="100%" alt="Mert Mercan — Software &amp; AI Developer">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=%24+building+RAG+pipelines+that+cite+their+sources;%24+orchestrating+multi-agent+systems;%24+running+local+LLMs+%E2%80%94+your+data+stays+yours;%24+shipping+AI+people+can+trust" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=79C0FF&background=10275A&center=true&vCenter=true&width=640&lines=%24+building+RAG+pipelines+that+cite+their+sources;%24+orchestrating+multi-agent+systems;%24+running+local+LLMs+%E2%80%94+your+data+stays+yours;%24+shipping+AI+people+can+trust" alt="Typing SVG">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/location-İstanbul,_TR-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff&labelColor=161b22" alt="İstanbul">
-  <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-0d1117?style=for-the-badge&logo=githubactions&logoColor=58a6ff&labelColor=161b22" alt="GGSOFT">
+  <img src="https://img.shields.io/badge/location-İstanbul,_TR-10275a?style=for-the-badge&logo=googlemaps&logoColor=58a6ff&labelColor=0a1633" alt="İstanbul">
+  <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-10275a?style=for-the-badge&logo=githubactions&logoColor=58a6ff&labelColor=0a1633" alt="GGSOFT">
 </p>
 
 ---
@@ -91,39 +91,39 @@ An **AI software team in a 3D office** on your own machine. A general-manager ag
 ### `~/tech-stack`
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go">
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-10275a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-10275a?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-10275a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Go-10275a?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go">
+  <img src="https://img.shields.io/badge/SQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL">
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude">
-  <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=1C9C8C" alt="LangChain">
-  <img src="https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/vLLM-0d1117?style=for-the-badge&logo=lightning&logoColor=58a6ff" alt="vLLM">
-  <img src="https://img.shields.io/badge/MCP-0d1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+  <img src="https://img.shields.io/badge/OpenAI-10275a?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Claude-10275a?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude">
+  <img src="https://img.shields.io/badge/LangChain-10275a?style=for-the-badge&logo=langchain&logoColor=1C9C8C" alt="LangChain">
+  <img src="https://img.shields.io/badge/Hugging_Face-10275a?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/Ollama-10275a?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/vLLM-10275a?style=for-the-badge&logo=lightning&logoColor=58a6ff" alt="vLLM">
+  <img src="https://img.shields.io/badge/MCP-10275a?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Ray-0d1117?style=for-the-badge&logo=ray&logoColor=028CF0" alt="Ray">
-  <img src="https://img.shields.io/badge/Temporal-0d1117?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal">
-  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=4FA6DA" alt="SQLite">
-  <img src="https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
+  <img src="https://img.shields.io/badge/FastAPI-10275a?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Ray-10275a?style=for-the-badge&logo=ray&logoColor=028CF0" alt="Ray">
+  <img src="https://img.shields.io/badge/Temporal-10275a?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal">
+  <img src="https://img.shields.io/badge/PostgreSQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-10275a?style=for-the-badge&logo=sqlite&logoColor=4FA6DA" alt="SQLite">
+  <img src="https://img.shields.io/badge/Prisma-10275a?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Electron-0d1117?style=for-the-badge&logo=electron&logoColor=47848F" alt="Electron">
-  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/React-10275a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-10275a?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Electron-10275a?style=for-the-badge&logo=electron&logoColor=47848F" alt="Electron">
+  <img src="https://img.shields.io/badge/Docker-10275a?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub_Actions-10275a?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Linux-10275a?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
 </p>
 
 ---
@@ -141,4 +141,4 @@ Merhaba, ben Mert. Yapay zekâ destekli yazılımlar geliştiriyorum: kaynak gö
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=110&section=footer" width="100%" alt="">
+<img src="assets/footer.svg" width="100%" alt="">
