@@ -7,6 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/location-İstanbul,_TR-10275a?style=for-the-badge&logo=googlemaps&logoColor=58a6ff&labelColor=0a1633" alt="İstanbul">
   <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-10275a?style=for-the-badge&logo=githubactions&logoColor=58a6ff&labelColor=0a1633" alt="GGSOFT">
+  <a href="https://www.linkedin.com/in/mertmmercann"><img src="https://img.shields.io/badge/LinkedIn-mertmmercann-10275a?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=0a1633" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -19,6 +20,7 @@ class MertMercan:
     company   = "GGSOFT · Paperwork"
     location  = "İstanbul, Türkiye"
     languages = ["Türkçe", "English"]
+    linkedin  = "linkedin.com/in/mertmmercann"
 
     focus = {
         "rag":         "hybrid retrieval, reranking, grounded answers with citations",
@@ -138,6 +140,8 @@ Merhaba, ben Mert. Yapay zekâ destekli yazılımlar geliştiriyorum: kaynak gö
 - **[Yazılım Ofisi](https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi):** Kendi bilgisayarında çalışan, 3D ofis görünümlü yapay zekâ yazılım ekibi.
 
 Şu an **GGSOFT**'ta *Paperwork* üzerinde Yazılım ve Yapay Zekâ Geliştiricisi olarak çalışıyorum.
+
+Bana [LinkedIn](https://www.linkedin.com/in/mertmmercann) üzerinden ulaşabilirsin.
 
 </details>
 
