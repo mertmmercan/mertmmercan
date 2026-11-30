@@ -1,13 +1,13 @@
 <img src="assets/header.svg" width="100%" alt="Mert Mercan — Software &amp; AI Developer">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=79C0FF&background=10275A&center=true&vCenter=true&width=640&lines=%24+building+RAG+pipelines+that+cite+their+sources;%24+orchestrating+multi-agent+systems;%24+running+local+LLMs+%E2%80%94+your+data+stays+yours;%24+shipping+AI+people+can+trust" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=A78BFA&background=1E1B4B&center=true&vCenter=true&width=640&lines=%24+building+RAG+pipelines+that+cite+their+sources;%24+orchestrating+multi-agent+systems;%24+running+local+LLMs+%E2%80%94+your+data+stays+yours;%24+shipping+AI+people+can+trust" alt="Typing SVG">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/location-İstanbul,_TR-10275a?style=for-the-badge&logo=googlemaps&logoColor=58a6ff&labelColor=0a1633" alt="İstanbul">
-  <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-10275a?style=for-the-badge&logo=githubactions&logoColor=58a6ff&labelColor=0a1633" alt="GGSOFT">
-  <a href="https://www.linkedin.com/in/mertmmercann"><img src="https://img.shields.io/badge/LinkedIn-mertmmercann-10275a?style=for-the-badge&labelColor=0a1633" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/location-İstanbul,_TR-1e1b4b?style=for-the-badge&logo=googlemaps&logoColor=a78bfa&labelColor=130f33" alt="İstanbul">
+  <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-1e1b4b?style=for-the-badge&logo=githubactions&logoColor=a78bfa&labelColor=130f33" alt="GGSOFT">
+  <a href="https://www.linkedin.com/in/mertmmercann"><img src="https://img.shields.io/badge/LinkedIn-mertmmercann-1e1b4b?style=for-the-badge&labelColor=130f33" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -117,54 +117,54 @@ An **AI software team in a 3D office** on your own machine. A general-manager ag
 **AI & LLM**
 
 <p>
-  <img src="https://img.shields.io/badge/LLM-10275a?style=for-the-badge&labelColor=0a1633" alt="LLM">
-  <img src="https://img.shields.io/badge/RAG-10275a?style=for-the-badge&labelColor=0a1633" alt="RAG">
-  <img src="https://img.shields.io/badge/CAG-10275a?style=for-the-badge&labelColor=0a1633" alt="CAG">
-  <img src="https://img.shields.io/badge/Fine--Tuning-10275a?style=for-the-badge&labelColor=0a1633" alt="Fine-Tuning">
-  <img src="https://img.shields.io/badge/AI_Agents-10275a?style=for-the-badge&labelColor=0a1633" alt="AI Agents">
-  <img src="https://img.shields.io/badge/NER-10275a?style=for-the-badge&labelColor=0a1633" alt="NER">
-  <img src="https://img.shields.io/badge/LangGraph-10275a?style=for-the-badge&logo=langchain&logoColor=1C9C8C&labelColor=0a1633" alt="LangGraph">
-  <img src="https://img.shields.io/badge/vLLM-10275a?style=for-the-badge&logo=lightning&logoColor=58a6ff&labelColor=0a1633" alt="vLLM">
-  <img src="https://img.shields.io/badge/PyTorch-10275a?style=for-the-badge&logo=pytorch&logoColor=EE4C2C&labelColor=0a1633" alt="PyTorch">
-  <img src="https://img.shields.io/badge/TensorFlow-10275a?style=for-the-badge&logo=tensorflow&logoColor=FF6F00&labelColor=0a1633" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/Pandas-10275a?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0a1633" alt="Pandas">
+  <img src="https://img.shields.io/badge/LLM-1e1b4b?style=for-the-badge&labelColor=130f33" alt="LLM">
+  <img src="https://img.shields.io/badge/RAG-1e1b4b?style=for-the-badge&labelColor=130f33" alt="RAG">
+  <img src="https://img.shields.io/badge/CAG-1e1b4b?style=for-the-badge&labelColor=130f33" alt="CAG">
+  <img src="https://img.shields.io/badge/Fine--Tuning-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Fine-Tuning">
+  <img src="https://img.shields.io/badge/AI_Agents-1e1b4b?style=for-the-badge&labelColor=130f33" alt="AI Agents">
+  <img src="https://img.shields.io/badge/NER-1e1b4b?style=for-the-badge&labelColor=130f33" alt="NER">
+  <img src="https://img.shields.io/badge/LangGraph-1e1b4b?style=for-the-badge&logo=langchain&logoColor=1C9C8C&labelColor=130f33" alt="LangGraph">
+  <img src="https://img.shields.io/badge/vLLM-1e1b4b?style=for-the-badge&logo=lightning&logoColor=a78bfa&labelColor=130f33" alt="vLLM">
+  <img src="https://img.shields.io/badge/PyTorch-1e1b4b?style=for-the-badge&logo=pytorch&logoColor=EE4C2C&labelColor=130f33" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-1e1b4b?style=for-the-badge&logo=tensorflow&logoColor=FF6F00&labelColor=130f33" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Pandas-1e1b4b?style=for-the-badge&logo=pandas&logoColor=white&labelColor=130f33" alt="Pandas">
 </p>
 
 **Software & Development**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-10275a?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=0a1633" alt="Python">
-  <img src="https://img.shields.io/badge/C%23-10275a?style=for-the-badge&labelColor=0a1633" alt="C#">
-  <img src="https://img.shields.io/badge/.NET-10275a?style=for-the-badge&logo=dotnet&logoColor=512BD4&labelColor=0a1633" alt=".NET">
-  <img src="https://img.shields.io/badge/JavaScript-10275a?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0a1633" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML-10275a?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=0a1633" alt="HTML">
-  <img src="https://img.shields.io/badge/SQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0a1633" alt="SQL">
-  <img src="https://img.shields.io/badge/Docker-10275a?style=for-the-badge&logo=docker&logoColor=2496ED&labelColor=0a1633" alt="Docker">
+  <img src="https://img.shields.io/badge/Python-1e1b4b?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=130f33" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-1e1b4b?style=for-the-badge&labelColor=130f33" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-1e1b4b?style=for-the-badge&logo=dotnet&logoColor=512BD4&labelColor=130f33" alt=".NET">
+  <img src="https://img.shields.io/badge/JavaScript-1e1b4b?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=130f33" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-1e1b4b?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=130f33" alt="HTML">
+  <img src="https://img.shields.io/badge/SQL-1e1b4b?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=130f33" alt="SQL">
+  <img src="https://img.shields.io/badge/Docker-1e1b4b?style=for-the-badge&logo=docker&logoColor=2496ED&labelColor=130f33" alt="Docker">
 </p>
 
 **Database & Process Management**
 
 <p>
-  <img src="https://img.shields.io/badge/Paperwork_BPM-10275a?style=for-the-badge&labelColor=0a1633" alt="Paperwork BPM">
-  <img src="https://img.shields.io/badge/Microsoft_SQL-10275a?style=for-the-badge&labelColor=0a1633" alt="Microsoft SQL">
-  <img src="https://img.shields.io/badge/PostgreSQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0a1633" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Power_BI-10275a?style=for-the-badge&labelColor=0a1633" alt="Power BI">
+  <img src="https://img.shields.io/badge/Paperwork_BPM-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Paperwork BPM">
+  <img src="https://img.shields.io/badge/Microsoft_SQL-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Microsoft SQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-1e1b4b?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=130f33" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Power_BI-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Power BI">
 </p>
 
 **Systems & Network (IT)**
 
 <p>
-  <img src="https://img.shields.io/badge/Active_Directory-10275a?style=for-the-badge&labelColor=0a1633" alt="Active Directory">
-  <img src="https://img.shields.io/badge/Network_Management-10275a?style=for-the-badge&labelColor=0a1633" alt="Network Management">
-  <img src="https://img.shields.io/badge/System_Administration-10275a?style=for-the-badge&labelColor=0a1633" alt="System Administration">
-  <img src="https://img.shields.io/badge/Identity_and_Access-10275a?style=for-the-badge&labelColor=0a1633" alt="Identity and Access Management">
-  <img src="https://img.shields.io/badge/Hardware-10275a?style=for-the-badge&labelColor=0a1633" alt="Hardware">
+  <img src="https://img.shields.io/badge/Active_Directory-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Active Directory">
+  <img src="https://img.shields.io/badge/Network_Management-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Network Management">
+  <img src="https://img.shields.io/badge/System_Administration-1e1b4b?style=for-the-badge&labelColor=130f33" alt="System Administration">
+  <img src="https://img.shields.io/badge/Identity_and_Access-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Identity and Access Management">
+  <img src="https://img.shields.io/badge/Hardware-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Hardware">
 </p>
 
 **Methodology**
 
 <p>
-  <img src="https://img.shields.io/badge/Agile_·_Scrum-10275a?style=for-the-badge&labelColor=0a1633" alt="Agile Scrum">
+  <img src="https://img.shields.io/badge/Agile_·_Scrum-1e1b4b?style=for-the-badge&labelColor=130f33" alt="Agile Scrum">
 </p>
 
 <sub><b>Soft skills</b> — analytical thinking · teamwork · stress & crisis management · openness to learning and growth</sub>

@@ -1,40 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mert Mercan — Software and AI Developer">
+  <title>Mert Mercan — Software &amp; AI Developer</title>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0a1633"/>
-      <stop offset="0.55" stop-color="#10275a"/>
-      <stop offset="1" stop-color="#1a3d85"/>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1f"/>
+      <stop offset="0.5" stop-color="#0b1030"/>
+      <stop offset="1" stop-color="#130f3a"/>
     </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.3" fill="#8fb4ff" opacity="0.14"/>
-    </pattern>
-    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.6">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
-    </radialGradient>
+
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="62"/>
+    </filter>
+    <filter id="frost" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="104"/>
+    </filter>
+
+    <linearGradient id="sheen" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.045"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.09"/>
+    </linearGradient>
+
+    <clipPath id="frame"><rect width="1200" height="300" rx="20"/></clipPath>
+    <clipPath id="card"><rect x="72" y="62" width="748" height="176" rx="24"/></clipPath>
   </defs>
-  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="280" rx="18" fill="url(#dots)"/>
-  <rect width="1200" height="280" rx="18" fill="url(#glow)"/>
 
-  <!-- pencere düğmeleri -->
-  <circle cx="34" cy="30" r="7" fill="#ff5f57"/>
-  <circle cx="58" cy="30" r="7" fill="#febc2e"/>
-  <circle cx="82" cy="30" r="7" fill="#28c840"/>
-  <text x="110" y="35" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="15" fill="#8fb4ff" opacity="0.8">~/mertmmercan — zsh</text>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#base)"/>
 
-  <g font-family="Consolas, 'Fira Code', 'Courier New', monospace">
-    <text x="60" y="110" font-size="20" fill="#7ee787">➜ <tspan fill="#79c0ff">~</tspan> <tspan fill="#e6edf3">whoami</tspan></text>
-    <text x="60" y="178" font-size="62" font-weight="700" fill="#ffffff">Mert Mercan</text>
-    <text x="60" y="222" font-size="22" fill="#a5c8ff">Software &amp; AI Developer · RAG · Multi-agent · Local-first AI</text>
-    <text x="60" y="252" font-size="17" fill="#7ee787">➜ <tspan fill="#79c0ff">~</tspan> <tspan fill="#e6edf3">_</tspan></text>
-  </g>
+    <!-- aurora: yumusak, yavas suzulen renk bulutlari -->
+    <g filter="url(#soft)" opacity="0.95">
+      <ellipse cx="180" cy="70" rx="330" ry="210" fill="#4338ca">
+        <animateTransform attributeName="transform" type="translate" dur="21s" repeatCount="indefinite"
+          calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; 130,46; 44,-34; 0,0"
+          keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      </ellipse>
+      <ellipse cx="660" cy="250" rx="360" ry="220" fill="#7c3aed">
+        <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+          calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; -110,-52; 70,26; 0,0"
+          keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      </ellipse>
+      <ellipse cx="1060" cy="80" rx="300" ry="190" fill="#14b8a6">
+        <animateTransform attributeName="transform" type="translate" dur="23s" repeatCount="indefinite"
+          calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; -86,58; -24,-40; 0,0"
+          keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      </ellipse>
+      <ellipse cx="880" cy="292" rx="320" ry="200" fill="#2563eb">
+        <animateTransform attributeName="transform" type="translate" dur="29s" repeatCount="indefinite"
+          calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; 96,-44; -62,18; 0,0"
+          keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      </ellipse>
+      <ellipse cx="430" cy="-18" rx="240" ry="150" fill="#db2777" opacity="0.7">
+        <animateTransform attributeName="transform" type="translate" dur="33s" repeatCount="indefinite"
+          calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; 74,52; 150,-16; 0,0"
+          keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      </ellipse>
+    </g>
 
-  <!-- sağ taraf: küçük kod süsü -->
-  <g font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="15" opacity="0.55">
-    <text x="860" y="100" fill="#ff7b72">def <tspan fill="#d2a8ff">answer</tspan><tspan fill="#e6edf3">(question):</tspan></text>
-    <text x="890" y="126" fill="#e6edf3">docs = <tspan fill="#d2a8ff">retrieve</tspan>(question)</text>
-    <text x="890" y="152" fill="#e6edf3">ctx  = <tspan fill="#d2a8ff">rerank</tspan>(docs)</text>
-    <text x="890" y="178" fill="#ff7b72">return <tspan fill="#d2a8ff">llm</tspan><tspan fill="#e6edf3">(ctx, cite=</tspan><tspan fill="#79c0ff">True</tspan><tspan fill="#e6edf3">)</tspan></text>
+    <!-- sag taraf: yavasca donen bilgi grafigi -->
+    <g opacity="0.6">
+      <animateTransform attributeName="transform" type="rotate" dur="72s" repeatCount="indefinite"
+        from="0 1002 150" to="360 1002 150"/>
+      <g stroke="#a5b4fc" stroke-opacity="0.38" stroke-width="1.2" fill="none">
+        <path d="M1002 150 L1097 150 M1002 150 L1049 232 M1002 150 L955 232 M1002 150 L907 150 M1002 150 L955 68 M1002 150 L1049 68"/>
+        <path d="M1097 150 L1049 232 L955 232 L907 150 L955 68 L1049 68 Z" stroke-opacity="0.2"/>
+      </g>
+      <g fill="#c4b5fd">
+        <circle cx="1097" cy="150" r="6.5"/>
+        <circle cx="1049" cy="232" r="6.5"/>
+        <circle cx="955" cy="232" r="6.5"><animate attributeName="r" values="6.5;9;6.5" dur="5s" repeatCount="indefinite"/></circle>
+        <circle cx="907" cy="150" r="6.5"/>
+        <circle cx="955" cy="68" r="6.5"><animate attributeName="r" values="6.5;9;6.5" dur="7s" repeatCount="indefinite"/></circle>
+        <circle cx="1049" cy="68" r="6.5"/>
+      </g>
+      <circle cx="1002" cy="150" r="11" fill="#5eead4">
+        <animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- buzlu cam panel: aurora'nin agir bulanik kopyasi panelin icine kirpiliyor -->
+    <g clip-path="url(#card)">
+      <g filter="url(#frost)" opacity="0.55">
+        <ellipse cx="180" cy="70" rx="330" ry="210" fill="#4338ca">
+          <animateTransform attributeName="transform" type="translate" dur="21s" repeatCount="indefinite"
+            calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; 130,46; 44,-34; 0,0"
+            keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+        </ellipse>
+        <ellipse cx="660" cy="250" rx="360" ry="220" fill="#7c3aed">
+          <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+            calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; -110,-52; 70,26; 0,0"
+            keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+        </ellipse>
+        <ellipse cx="430" cy="-18" rx="240" ry="150" fill="#db2777" opacity="0.7">
+          <animateTransform attributeName="transform" type="translate" dur="33s" repeatCount="indefinite"
+            calcMode="spline" keyTimes="0;0.33;0.66;1" values="0,0; 74,52; 150,-16; 0,0"
+            keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"/>
+        </ellipse>
+      </g>
+      <rect x="72" y="62" width="748" height="176" fill="url(#sheen)"/>
+    </g>
+    <rect x="72" y="62" width="748" height="176" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+
+    <!-- panel icerigi -->
+    <text x="104" y="107" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="14"
+          letter-spacing="3.4" fill="#5eead4" opacity="0.95">AI &amp; SOFTWARE DEVELOPER</text>
+    <text x="100" y="172" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+          font-size="56" font-weight="700" fill="#ffffff">Mert Mercan</text>
+    <text x="104" y="208" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+          font-size="19" fill="#c7d2fe">RAG · Multi-agent systems · Local-first AI</text>
   </g>
 </svg>
