@@ -32,6 +32,28 @@ class MertMercan:
         return "Ship AI people can trust."
 ```
 
+### `~/experience`
+
+| Period | Role | Company |
+| :--- | :--- | :--- |
+| **Feb 2026 — present** | AI & Software Developer | Paperwork · İstanbul |
+| **Jul 2025 — Feb 2026** | Business Analyst | Paperwork · İstanbul |
+| **Feb 2024 — Jun 2025** | AI Developer | Intellity Artificial Intelligence · İstanbul |
+
+```yaml
+- llm_solutions:  developing, testing and integrating LLM-based AI solutions into enterprise processes
+- retrieval:      RAG, CAG and NER architectures for information retrieval, document analysis and Q&A
+- model_work:     fine-tuning, model evaluation and performance optimisation on open & commercial LLMs
+- agents:         AI agent architectures that run multi-step business processes autonomously
+- orchestration:  agent orchestration, task management and decision mechanisms with LangGraph
+- serving:        high-performance model services with vLLM to scale AI applications
+- delivery:       containerisation, deployment and environment management with Docker
+- engineering:    AI services, API integrations and automation in Python and C#
+- data:           data modelling, data processing and AI data infrastructure on MSSQL & PostgreSQL
+- bpm:            AI-assisted business processes, form development, process design on Paperwork BPM
+- integration:    SAP, ERP and third-party system integrations for enterprise AI solutions
+```
+
 ### `~/featured-projects`
 
 <table>
@@ -90,43 +112,62 @@ An **AI software team in a 3D office** on your own machine. A general-manager ag
   what: REST API with local-or-hosted LLM for prediction, risk analysis & KPI suggestions
 ```
 
-### `~/tech-stack`
+### `~/skills`
+
+**AI & LLM**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-10275a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-10275a?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-10275a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Go-10275a?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go">
-  <img src="https://img.shields.io/badge/SQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL">
+  <img src="https://img.shields.io/badge/LLM-10275a?style=for-the-badge&labelColor=0a1633" alt="LLM">
+  <img src="https://img.shields.io/badge/RAG-10275a?style=for-the-badge&labelColor=0a1633" alt="RAG">
+  <img src="https://img.shields.io/badge/CAG-10275a?style=for-the-badge&labelColor=0a1633" alt="CAG">
+  <img src="https://img.shields.io/badge/Fine--Tuning-10275a?style=for-the-badge&labelColor=0a1633" alt="Fine-Tuning">
+  <img src="https://img.shields.io/badge/AI_Agents-10275a?style=for-the-badge&labelColor=0a1633" alt="AI Agents">
+  <img src="https://img.shields.io/badge/NER-10275a?style=for-the-badge&labelColor=0a1633" alt="NER">
+  <img src="https://img.shields.io/badge/LangGraph-10275a?style=for-the-badge&logo=langchain&logoColor=1C9C8C&labelColor=0a1633" alt="LangGraph">
+  <img src="https://img.shields.io/badge/vLLM-10275a?style=for-the-badge&logo=lightning&logoColor=58a6ff&labelColor=0a1633" alt="vLLM">
+  <img src="https://img.shields.io/badge/PyTorch-10275a?style=for-the-badge&logo=pytorch&logoColor=EE4C2C&labelColor=0a1633" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-10275a?style=for-the-badge&logo=tensorflow&logoColor=FF6F00&labelColor=0a1633" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Pandas-10275a?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0a1633" alt="Pandas">
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-10275a?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/Claude-10275a?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude">
-  <img src="https://img.shields.io/badge/LangChain-10275a?style=for-the-badge&logo=langchain&logoColor=1C9C8C" alt="LangChain">
-  <img src="https://img.shields.io/badge/Hugging_Face-10275a?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/Ollama-10275a?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/vLLM-10275a?style=for-the-badge&logo=lightning&logoColor=58a6ff" alt="vLLM">
-  <img src="https://img.shields.io/badge/MCP-10275a?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
-</p>
+**Software & Development**
 
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-10275a?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Ray-10275a?style=for-the-badge&logo=ray&logoColor=028CF0" alt="Ray">
-  <img src="https://img.shields.io/badge/Temporal-10275a?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal">
-  <img src="https://img.shields.io/badge/PostgreSQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/SQLite-10275a?style=for-the-badge&logo=sqlite&logoColor=4FA6DA" alt="SQLite">
-  <img src="https://img.shields.io/badge/Prisma-10275a?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
+  <img src="https://img.shields.io/badge/Python-10275a?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=0a1633" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-10275a?style=for-the-badge&logo=csharp&logoColor=239120&labelColor=0a1633" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-10275a?style=for-the-badge&logo=dotnet&logoColor=512BD4&labelColor=0a1633" alt=".NET">
+  <img src="https://img.shields.io/badge/JavaScript-10275a?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0a1633" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-10275a?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=0a1633" alt="HTML">
+  <img src="https://img.shields.io/badge/SQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0a1633" alt="SQL">
+  <img src="https://img.shields.io/badge/Docker-10275a?style=for-the-badge&logo=docker&logoColor=2496ED&labelColor=0a1633" alt="Docker">
 </p>
 
+**Database & Process Management**
+
 <p>
-  <img src="https://img.shields.io/badge/React-10275a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-10275a?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Electron-10275a?style=for-the-badge&logo=electron&logoColor=47848F" alt="Electron">
-  <img src="https://img.shields.io/badge/Docker-10275a?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-10275a?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Linux-10275a?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/Paperwork_BPM-10275a?style=for-the-badge&labelColor=0a1633" alt="Paperwork BPM">
+  <img src="https://img.shields.io/badge/Microsoft_SQL-10275a?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927&labelColor=0a1633" alt="Microsoft SQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0a1633" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Power_BI-10275a?style=for-the-badge&logo=powerbi&logoColor=F2C811&labelColor=0a1633" alt="Power BI">
 </p>
+
+**Systems & Network (IT)**
+
+<p>
+  <img src="https://img.shields.io/badge/Active_Directory-10275a?style=for-the-badge&logo=microsoft&logoColor=58a6ff&labelColor=0a1633" alt="Active Directory">
+  <img src="https://img.shields.io/badge/Network_Management-10275a?style=for-the-badge&labelColor=0a1633" alt="Network Management">
+  <img src="https://img.shields.io/badge/System_Administration-10275a?style=for-the-badge&labelColor=0a1633" alt="System Administration">
+  <img src="https://img.shields.io/badge/Identity_and_Access-10275a?style=for-the-badge&labelColor=0a1633" alt="Identity and Access Management">
+  <img src="https://img.shields.io/badge/Hardware-10275a?style=for-the-badge&labelColor=0a1633" alt="Hardware">
+</p>
+
+**Methodology**
+
+<p>
+  <img src="https://img.shields.io/badge/Agile_·_Scrum-10275a?style=for-the-badge&labelColor=0a1633" alt="Agile Scrum">
+</p>
+
+<sub><b>Soft skills</b> — analytical thinking · teamwork · stress & crisis management · openness to learning and growth</sub>
 
 ---
 
@@ -136,10 +177,18 @@ An **AI software team in a 3D office** on your own machine. A general-manager ag
 
 Merhaba, ben Mert. Yapay zekâ destekli yazılımlar geliştiriyorum: kaynak göstererek cevap veren **RAG** sistemleri, onay akışlı **çok ajanlı** mimariler ve verinin kullanıcının bilgisayarından hiç çıkmadığı **yerel (offline) yapay zekâ** araçları.
 
+**Deneyim**
+
+| Dönem | Rol | Şirket |
+| :--- | :--- | :--- |
+| **Şub 2026 — devam ediyor** | Yapay Zekâ & Yazılım Geliştirme | Paperwork · İstanbul |
+| **Tem 2025 — Şub 2026** | İş Analisti | Paperwork · İstanbul |
+| **Şub 2024 — Haz 2025** | Yapay Zekâ Geliştirici | Intellity Artificial Intelligence · İstanbul |
+
+**Açık kaynak projelerim**
+
 - **[MailRag](https://github.com/mertmmercan/MailRag):** İnternetsiz çalışan e-posta asistanı. Maillerine soru sor, Outlook gibi klasör ve kurallarla düzenle.
 - **[Yazılım Ofisi](https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi):** Kendi bilgisayarında çalışan, 3D ofis görünümlü yapay zekâ yazılım ekibi.
-
-Şu an **GGSOFT**'ta *Paperwork* üzerinde Yazılım ve Yapay Zekâ Geliştiricisi olarak çalışıyorum.
 
 Bana [LinkedIn](https://www.linkedin.com/in/mertmmercann) üzerinden ulaşabilirsin.
 
