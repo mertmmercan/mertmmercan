@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/location-İstanbul,_TR-10275a?style=for-the-badge&logo=googlemaps&logoColor=58a6ff&labelColor=0a1633" alt="İstanbul">
   <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-10275a?style=for-the-badge&logo=githubactions&logoColor=58a6ff&labelColor=0a1633" alt="GGSOFT">
-  <a href="https://www.linkedin.com/in/mertmmercann"><img src="https://img.shields.io/badge/LinkedIn-mertmmercann-10275a?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=0a1633" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mertmmercann"><img src="https://img.shields.io/badge/LinkedIn-mertmmercann-10275a?style=for-the-badge&labelColor=0a1633" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -134,7 +134,7 @@ An **AI software team in a 3D office** on your own machine. A general-manager ag
 
 <p>
   <img src="https://img.shields.io/badge/Python-10275a?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=0a1633" alt="Python">
-  <img src="https://img.shields.io/badge/C%23-10275a?style=for-the-badge&logo=csharp&logoColor=239120&labelColor=0a1633" alt="C#">
+  <img src="https://img.shields.io/badge/C%23-10275a?style=for-the-badge&labelColor=0a1633" alt="C#">
   <img src="https://img.shields.io/badge/.NET-10275a?style=for-the-badge&logo=dotnet&logoColor=512BD4&labelColor=0a1633" alt=".NET">
   <img src="https://img.shields.io/badge/JavaScript-10275a?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0a1633" alt="JavaScript">
   <img src="https://img.shields.io/badge/HTML-10275a?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=0a1633" alt="HTML">
@@ -146,15 +146,15 @@ An **AI software team in a 3D office** on your own machine. A general-manager ag
 
 <p>
   <img src="https://img.shields.io/badge/Paperwork_BPM-10275a?style=for-the-badge&labelColor=0a1633" alt="Paperwork BPM">
-  <img src="https://img.shields.io/badge/Microsoft_SQL-10275a?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927&labelColor=0a1633" alt="Microsoft SQL">
+  <img src="https://img.shields.io/badge/Microsoft_SQL-10275a?style=for-the-badge&labelColor=0a1633" alt="Microsoft SQL">
   <img src="https://img.shields.io/badge/PostgreSQL-10275a?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0a1633" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Power_BI-10275a?style=for-the-badge&logo=powerbi&logoColor=F2C811&labelColor=0a1633" alt="Power BI">
+  <img src="https://img.shields.io/badge/Power_BI-10275a?style=for-the-badge&labelColor=0a1633" alt="Power BI">
 </p>
 
 **Systems & Network (IT)**
 
 <p>
-  <img src="https://img.shields.io/badge/Active_Directory-10275a?style=for-the-badge&logo=microsoft&logoColor=58a6ff&labelColor=0a1633" alt="Active Directory">
+  <img src="https://img.shields.io/badge/Active_Directory-10275a?style=for-the-badge&labelColor=0a1633" alt="Active Directory">
   <img src="https://img.shields.io/badge/Network_Management-10275a?style=for-the-badge&labelColor=0a1633" alt="Network Management">
   <img src="https://img.shields.io/badge/System_Administration-10275a?style=for-the-badge&labelColor=0a1633" alt="System Administration">
   <img src="https://img.shields.io/badge/Identity_and_Access-10275a?style=for-the-badge&labelColor=0a1633" alt="Identity and Access Management">
