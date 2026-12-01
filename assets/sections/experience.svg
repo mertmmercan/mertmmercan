@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="~/experience">
+  <title>~/experience</title>
+  <defs>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070b1f"/><stop offset="0.55" stop-color="#0b1030"/><stop offset="1" stop-color="#130f3a"/>
+  </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></linearGradient>
+    <clipPath id="f"><rect width="1200" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#f)">
+    <rect width="1200" height="64" fill="url(#b)"/>
+    <rect width="1200" height="64" fill="url(#fade)"/>
+    <rect width="5" height="64" fill="url(#bar)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="62.5" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <text x="32" y="40" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="22" xml:space="preserve"><tspan fill="#5eead4">$</tspan> <tspan fill="#8b93b8">cd</tspan> <tspan fill="#a78bfa">~/</tspan><tspan fill="#ffffff" font-weight="600">experience</tspan></text>
+  <text x="1168" y="39" text-anchor="end" font-family="Consolas, 'Fira Code', 'Courier New', monospace" font-size="15" fill="#64748b"># 2024 → now</text>
+</svg>
