@@ -1,25 +1,21 @@
-<img src="assets/header.svg" width="100%" alt="Mert Mercan — Software &amp; AI Developer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg">
+  <img src="assets/light/hero.svg" width="100%" alt="Mert Mercan, AI & Software Developer in Istanbul. I build AI that enterprises can trust: grounded RAG, multi-agent workflows, local-first LLMs. Experience: AI & Software Developer at Paperwork (Feb 2026 – present), Business Analyst at Paperwork (Jul 2025 – Feb 2026), AI Developer at Intellity Artificial Intelligence (Feb 2024 – Jun 2025).">
+</picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=A78BFA&background=1E1B4B&center=true&vCenter=true&width=640&lines=%24+building+RAG+pipelines+that+cite+their+sources;%24+orchestrating+multi-agent+systems;%24+running+local+LLMs+%E2%80%94+your+data+stays+yours;%24+shipping+AI+people+can+trust" alt="Typing SVG">
+  <a href="https://www.linkedin.com/in/mertmmercann"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/location-İstanbul,_TR-1e1b4b?style=for-the-badge&logo=googlemaps&logoColor=a78bfa&labelColor=130f33" alt="İstanbul">
-  <img src="https://img.shields.io/badge/now-GGSOFT_·_Paperwork-1e1b4b?style=for-the-badge&logo=githubactions&logoColor=a78bfa&labelColor=130f33" alt="GGSOFT">
-  <a href="https://www.linkedin.com/in/mertmmercann"><img src="https://img.shields.io/badge/LinkedIn-mertmmercann-1e1b4b?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=130f33" alt="LinkedIn"></a>
-</p>
+### What I focus on
 
-<img src="assets/sections/about.svg" width="100%" alt="~/about-me">
-
-<img src="assets/about-terminal.svg" width="100%" alt="whoami: Mert Mercan — software & AI developer at GGSOFT · Paperwork. Focus: RAG with grounded citations, multi-agent orchestration with human-in-the-loop, local-first AI via Ollama / vLLM. Motto: Ship AI people can trust.">
-
-<img src="assets/sections/experience.svg" width="100%" alt="~/experience">
-
-<img src="assets/experience.svg" width="100%" alt="Feb 2024 — Jun 2025: AI Developer, Intellity Artificial Intelligence · Jul 2025 — Feb 2026: Business Analyst, Paperwork · Feb 2026 — present: AI & Software Developer, Paperwork">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/focus.svg">
+  <img src="assets/light/focus.svg" width="100%" alt="Grounded RAG: hybrid retrieval and reranking, every answer cites its source. Multi-agent systems: LangGraph orchestration with guardrails and human approval. Local-first AI: Ollama and vLLM on your hardware, the data never leaves it.">
+</picture>
 
 <details>
-<summary><b>what that looks like day to day</b></summary>
+<summary><b>What that looks like day to day</b></summary>
 
 ```yaml
 - llm_solutions:  developing, testing and integrating LLM-based AI solutions into enterprise processes
@@ -37,50 +33,52 @@
 
 </details>
 
-<img src="assets/sections/projects.svg" width="100%" alt="~/featured-projects">
+### Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/mertmmercan/MailRag"><img src="assets/projects/mailrag.svg" width="100%" alt="MailRag — offline email RAG assistant"></a>
-<a href="https://github.com/mertmmercan/MailRag"><img src="https://raw.githubusercontent.com/mertmmercan/MailRag/main/docs/ekran.png" width="100%" alt="MailRag screenshot"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi"><img src="assets/projects/yazilim-ofisi.svg" width="100%" alt="Yazılım Ofisi — AI software team in a 3D office"></a>
-<a href="https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi"><img src="https://raw.githubusercontent.com/mertmmercan/yapay-zeka-yazilim-ofisi/main/docs/ekran-goruntuleri/ofis.png" width="100%" alt="Yazılım Ofisi screenshot"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/mertmmercan/ERPilot-AI"><img src="assets/projects/erpilot.svg" width="100%" alt="ERPilot-AI — AI-assisted inventory management"></a>
-<a href="https://github.com/mertmmercan/ERPilot-AI"><img src="https://raw.githubusercontent.com/mertmmercan/ERPilot-AI/main/docs/screenshots/dashboard.png" width="100%" alt="ERPilot-AI screenshot"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/mertmmercan/universal-chatbot"><img src="assets/projects/universal-chatbot.svg" width="100%" alt="Universal Chatbot — self-hosted chatbot platform"></a>
-<a href="https://github.com/mertmmercan/universal-chatbot"><img src="https://raw.githubusercontent.com/mertmmercan/universal-chatbot/master/docs/screenshots/dashboard.png" width="100%" alt="Universal Chatbot screenshot"></a>
-</td>
-</tr>
-</table>
+<a href="https://github.com/mertmmercan/industrial-vision-ai">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/flagship.svg">
+  <img src="assets/light/flagship.svg" width="100%" alt="Industrial Vision AI: visual quality inspection for production lines. PatchCore finds the defect, a vision-language model explains it. 0 of 63 defects missed, 0 of 20 false alarms, image AUROC 1.00.">
+</picture>
+</a>
 
-<img src="assets/sections/production.svg" width="100%" alt="~/production-work">
+<a href="https://github.com/mertmmercan/industrial-vision-ai"><img src="https://raw.githubusercontent.com/mertmmercan/industrial-vision-ai/main/docs/images/00_nasil_calisir.png" width="100%" alt="How Industrial Vision AI works: camera image, PatchCore heatmap, the marked region and the zoomed crop that the vision-language model reads"></a>
 
-<img src="assets/production.svg" width="100%" alt="Private production work: multi-agent e-commerce decisioning, content pipeline, multi-user local RAG service, document processing, email intelligence, OKR & performance platform">
-
-<img src="assets/sections/skills.svg" width="100%" alt="~/skills">
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,ts,react,nodejs,fastapi,docker,postgres,sqlite,pytorch,tensorflow,git,githubactions&perline=15" alt="Python, C#, .NET, JavaScript, TypeScript, React, Node.js, FastAPI, Docker, PostgreSQL, SQLite, PyTorch, TensorFlow, Git, GitHub Actions">
+<p>
+  <a href="https://github.com/mertmmercan/MailRag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects/mailrag.svg"><img src="assets/light/projects/mailrag.svg" width="49.5%" alt="MailRag: offline email RAG assistant with clickable sources"></picture></a>
+  <a href="https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects/yazilim-ofisi.svg"><img src="assets/light/projects/yazilim-ofisi.svg" width="49.5%" alt="Yazılım Ofisi: an AI software team in a 3D office, with approval gates"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/mertmmercan/ERPilot-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects/erpilot.svg"><img src="assets/light/projects/erpilot.svg" width="49.5%" alt="ERPilot-AI: AI-assisted inventory management with a Turkish-speaking assistant"></picture></a>
+  <a href="https://github.com/mertmmercan/universal-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects/universal-chatbot.svg"><img src="assets/light/projects/universal-chatbot.svg" width="49.5%" alt="Universal Chatbot: self-hosted chatbot platform for any website and sector"></picture></a>
 </p>
 
-<img src="assets/skills.svg" width="100%" alt="AI & LLM: LLM, RAG, CAG, Fine-Tuning, AI Agents, NER, LangGraph, vLLM, Ollama, Pandas · Enterprise & infra: Paperwork BPM, Microsoft SQL, Power BI, SAP / ERP integration, Active Directory, Network Management, System Administration, IAM, Agile · Scrum">
+### Production work
 
-<sub><b>Soft skills</b> — analytical thinking · teamwork · stress & crisis management · openness to learning and growth</sub>
+<sub>Private systems built for employers and clients.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/production.svg">
+  <img src="assets/light/production.svg" width="100%" alt="Private production work: multi-agent e-commerce decisioning, content pipeline, multi-user local RAG service, document processing, email intelligence, OKR and performance platform.">
+</picture>
+
+### Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccs%2Cdotnet%2Cjs%2Cts%2Creact%2Cnodejs%2Cfastapi%2Cdocker%2Cpostgres%2Csqlite%2Cpytorch%2Ctensorflow%2Cgit%2Cgithubactions&perline=15&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,ts,react,nodejs,fastapi,docker,postgres,sqlite,pytorch,tensorflow,git,githubactions&perline=15&theme=light" width="100%" alt="Python, C#, .NET, JavaScript, TypeScript, React, Node.js, FastAPI, Docker, PostgreSQL, SQLite, PyTorch, TensorFlow, Git, GitHub Actions">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/skills.svg">
+  <img src="assets/light/skills.svg" width="100%" alt="AI & LLM: LLM, RAG, CAG, fine-tuning, AI agents, NER, LangGraph, vLLM, Ollama, PatchCore, vision-language models, Pandas. Enterprise & infra: Paperwork BPM, Microsoft SQL, PostgreSQL, Power BI, SAP / ERP integration, Docker, Active Directory, IAM, system administration, Agile · Scrum.">
+</picture>
 
 <details>
 <summary><b>🇹🇷 Türkçe özet</b></summary>
 <br>
 
-Merhaba, ben Mert. Yapay zekâ destekli yazılımlar geliştiriyorum: kaynak göstererek cevap veren **RAG** sistemleri, onay akışlı **çok ajanlı** mimariler ve verinin kullanıcının bilgisayarından hiç çıkmadığı **yerel (offline) yapay zekâ** araçları.
+Merhaba, ben Mert. Kurumların güvenebileceği yapay zekâ sistemleri geliştiriyorum: kaynak göstererek cevap veren **RAG** sistemleri, onay akışlı **çok ajanlı** mimariler ve verinin kullanıcının bilgisayarından hiç çıkmadığı **yerel (offline) yapay zekâ** araçları.
 
 **Deneyim**
 
@@ -92,6 +90,7 @@ Merhaba, ben Mert. Yapay zekâ destekli yazılımlar geliştiriyorum: kaynak gö
 
 **Açık kaynak projelerim**
 
+- **[Industrial Vision AI](https://github.com/mertmmercan/industrial-vision-ai):** Üretim hattı için görsel kalite kontrol. PatchCore kusuru bulur, görsel dil modeli Türkçe açıklar. 63 kusurdan hiçbirini kaçırmadı, güvenlik öncelikli tasarım.
 - **[MailRag](https://github.com/mertmmercan/MailRag):** İnternetsiz çalışan e-posta asistanı. Maillerine soru sor, Outlook gibi klasör ve kurallarla düzenle.
 - **[Yazılım Ofisi](https://github.com/mertmmercan/yapay-zeka-yazilim-ofisi):** Kendi bilgisayarında çalışan, 3D ofis görünümlü yapay zekâ yazılım ekibi.
 - **[ERPilot-AI](https://github.com/mertmmercan/ERPilot-AI):** Yerel yapay zekâ destekli stok yönetim sistemi. Streamlit + PostgreSQL + Ollama.
@@ -101,4 +100,4 @@ Bana [LinkedIn](https://www.linkedin.com/in/mertmmercann) üzerinden ulaşabilir
 
 </details>
 
-<img src="assets/footer.svg" width="100%" alt="">
+<sub>Visuals are generated by <code>tools/build_assets.py</code> in a light and a dark variant.</sub>
